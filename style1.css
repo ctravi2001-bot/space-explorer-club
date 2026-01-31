@@ -1,0 +1,32 @@
+body{
+    background-color: black;
+    color: white;
+}
+input[type="text"]{
+    background-color: blue;
+}
+ul>li{
+    color: red;
+}
+h1+h2{
+    background-color: pink;
+}
+ li:hover{
+    background-color: aqua;
+}
+li:nth-child(3){
+    color: blueviolet;
+}
+p:not(:first-of-type){
+    text-decoration: underline overline;
+}
+li::before{
+    content: "🎈";
+}
+a::after{
+    content: "🚀";
+}
+p::first-letter{
+    font-size: 50px;
+    color: rgb(red, green, blue);
+}
